@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora BDD/TDD</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <main class="app-shell" aria-label="Calculadora">
+        <section class="calculator" aria-label="Calculadora simples">
+            <header class="calculator-header">
+                <h1>Calculadora BDD</h1>
+                <p>Use os botoes ou o teclado para calcular.</p>
+            </header>
+            <output class="display" id="display" aria-live="polite">0</output>
+
+            <div class="keys" aria-label="Teclado da calculadora">
+                <button type="button" class="key key-clear" data-value="C" aria-label="Limpar">C</button>
+                <button type="button" class="key" data-value="sign" aria-label="Alternar sinal">+/-</button>
+                <button type="button" class="key" data-value="backspace" aria-label="Apagar ultimo digito">⌫</button>
+                <button type="button" class="key key-operator" data-value="/" aria-label="Dividir">÷</button>
+
+                <button type="button" class="key" data-value="7" aria-label="Numero sete">7</button>
+                <button type="button" class="key" data-value="8" aria-label="Numero oito">8</button>
+                <button type="button" class="key" data-value="9" aria-label="Numero nove">9</button>
+                <button type="button" class="key key-operator" data-value="*" aria-label="Multiplicar">×</button>
+
+                <button type="button" class="key" data-value="4" aria-label="Numero quatro">4</button>
+                <button type="button" class="key" data-value="5" aria-label="Numero cinco">5</button>
+                <button type="button" class="key" data-value="6" aria-label="Numero seis">6</button>
+                <button type="button" class="key key-operator" data-value="-" aria-label="Subtrair">−</button>
+
+                <button type="button" class="key" data-value="1" aria-label="Numero um">1</button>
+                <button type="button" class="key" data-value="2" aria-label="Numero dois">2</button>
+                <button type="button" class="key" data-value="3" aria-label="Numero tres">3</button>
+                <button type="button" class="key key-operator" data-value="+" aria-label="Somar">+</button>
+
+                <button type="button" class="key key-zero" data-value="0" aria-label="Numero zero">0</button>
+                <button type="button" class="key" data-value="." aria-label="Ponto decimal">.</button>
+                <button type="button" class="key key-equals" data-value="=" aria-label="Calcular resultado">=</button>
+            </div>
+        </section>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
